@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "user1",
+      "description": "Avatar for Sarah Lee",
+      "imageUrl": "https://picsum.photos/seed/user1/40/40",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "user2",
+      "description": "Avatar for John Doe",
+      "imageUrl": "https://picsum.photos/seed/user2/40/40",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "user3",
+      "description": "Avatar for Maria Garcia",
+      "imageUrl": "https://picsum.photos/seed/user3/40/40",
+      "imageHint": "woman profile"
+    },
+    {
+      "id": "user4",
+      "description": "Avatar for Kenji Tanaka",
+      "imageUrl": "https://picsum.photos/seed/user4/40/40",
+      "imageHint": "man profile"
+    }
+  ]
+}
